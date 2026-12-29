@@ -1,16 +1,16 @@
-## Hi there 👋
+## Hi, I'm MorenRx 👋
 
-<!--
-**MorenRx/MorenRx** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software developer working across backend, Android, and game modding.
 
-Here are some ideas to get you started:
+### 🎮 Minecraft Mods (86K+ downloads)
+- **Enigmatic Addons Fix** — fixes for Enigmatic Addons
+- **Soph Upgrade Addons** — more upgrades for Sophisticated Backpacks
+- **Quartz Flower Helper** — client-side auto-refresh for quartz flowers
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Available on [CurseForge](https://www.curseforge.com/members/morenrx/projects) and Modrinth.
+
+### 🛠 Tech
+Java / Spring Boot · Android (Kotlin, Compose) · Vue · Android reverse engineering
+
+### ☕ Support
+If my mods helped you, consider supporting me on [Afdian](https://afdian.com/a/MorenRx).
